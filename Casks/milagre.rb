@@ -1,8 +1,8 @@
 cask "milagre" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.233.0"
-  sha256 arm: "74465b94adaa0ef8e778a8f992358512ec33f95db8f090e31a8368791b0ca3ce", intel: "5627e457d8214942ae0479272cb0df2fd354fd12de82b81f3ecfaac74867a1cb"
+  version "0.234.0"
+  sha256 arm: "e7721607f7a1371dc6d32954068d0e0b034d95ee9e0462195c56aa33ab659d6f", intel: "8a75b190e49da4140af48afbaa8fc570907c7521cd510574ca7acbd3b0da9529"
 
   url "https://github.com/the-ptf/milagre/releases/download/v#{version}/Milagre-#{version}-#{arch}.dmg"
   name "Milagre"
